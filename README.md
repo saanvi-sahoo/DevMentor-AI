@@ -1,6 +1,6 @@
 # DevMentor-AI
 
-### Your AI-powered coding mentor.
+### Your AI-powered coding mentor
 
 [![Python 3.14](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Reflex 0.12](https://img.shields.io/badge/UI-Reflex%200.12-6C49B8)](https://reflex.dev/)
